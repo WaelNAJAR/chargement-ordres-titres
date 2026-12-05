@@ -1,0 +1,5 @@
+*.log
+rejets.csv
+doublons.csvmetadata/rdbms/mysql_titres.json
+rejets.txt
+doublons.txt

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ordres>
+  <ordre><id>1</id><date>2026-11-12</date><client>C002</client><code_titre>FR0000000004</code_titre><sens>VENTE</sens><quantite>13</quantite><prix>20.14</prix></ordre>
+  <ordre><id>2</id><date>2026-11-19</date><client>C001</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>15</quantite><prix>137.36</prix></ordre>
+  <ordre><id>3</id><date>2026-11-08</date><client>C001</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>108</quantite><prix>19.78</prix></ordre>
+  <ordre><id>4</id><date>2026-11-04</date><client>C005</client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>145</quantite><prix>27.33</prix></ordre>
+  <ordre><id>5</id><date>2026-11-09</date><client>C006</client><code_titre>FR0000000001</code_titre><sens>VENTE</sens><quantite>150</quantite><prix>65.54</prix></ordre>
+  <ordre><id>6</id><date>2026-11-09</date><client>C001</client><code_titre>FR0000000002</code_titre><sens>ACHAT</sens><quantite>-10</quantite><prix>30.2</prix></ordre>
+  <ordre><id>7</id><date>2026-11-05</date><client>C005</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>175</quantite><prix>35.3</prix></ordre>
+  <ordre><id>8</id><date>2026-11-20</date><client>C005</client><code_titre>FR0000000002</code_titre><sens>ACHAT</sens><quantite>25</quantite><prix>86.68</prix></ordre>
+  <ordre><id>9</id><date>2026-11-04</date><client>C005</client><code_titre>FR0000000001</code_titre><sens>VENTE</sens><quantite>53</quantite><prix>79.5</prix></ordre>
+  <ordre><id>10</id><date>2026-11-19</date><client>C004</client><code_titre>FR0000000003</code_titre><sens>ACHAT</sens><quantite>150</quantite><prix>139.28</prix></ordre>
+  <ordre><id>11</id><date>2026-11-13</date><client>C003</client><code_titre>FR0000000002</code_titre><sens>ACHAT</sens><quantite>179</quantite><prix>119.18</prix></ordre>
+  <ordre><id>12</id><date>2026-11-04</date><client>C005</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>127</quantite><prix>132.52</prix></ordre>
+  <ordre><id>13</id><date>2026-11-25</date><client>C004</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>19</quantite><prix>0</prix></ordre>
+  <ordre><id>14</id><date>2026-11-15</date><client>C002</client><code_titre>FR0000000003</code_titre><sens>ACHAT</sens><quantite>126</quantite><prix>69.04</prix></ordre>
+  <ordre><id>15</id><date>2026-11-23</date><client>C001</client><code_titre>FR0000000003</code_titre><sens>ACHAT</sens><quantite>178</quantite><prix>59.02</prix></ordre>
+  <ordre><id>16</id><date>2026-11-17</date><client>C005</client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>24</quantite><prix>142.26</prix></ordre>
+  <ordre><id>17</id><date>2026-11-17</date><client>C006</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>188</quantite><prix>108.21</prix></ordre>
+  <ordre><id>18</id><date>2026-11-22</date><client>C005</client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>184</quantite><prix>64.01</prix></ordre>
+  <ordre><id>19</id><date>2026-11-23</date><client>C003</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>91</quantite><prix>33.53</prix></ordre>
+  <ordre><id>20</id><date>2026-11-05</date><client>C004</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>197</quantite><prix>50.24</prix></ordre>
+  <ordre><id>21</id><date>2026-11-25</date><client></client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>128</quantite><prix>21.28</prix></ordre>
+  <ordre><id>22</id><date>2026-11-16</date><client>C004</client><code_titre>FR0000000003</code_titre><sens>ACHAT</sens><quantite>111</quantite><prix>130.96</prix></ordre>
+  <ordre><id>23</id><date>2026-11-10</date><client>C006</client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>175</quantite><prix>133.79</prix></ordre>
+  <ordre><id>24</id><date>2026-11-09</date><client>C002</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>39</quantite><prix>42.47</prix></ordre>
+  <ordre><id>25</id><date>2026-11-09</date><client>C001</client><code_titre>FR0000000004</code_titre><sens>VENTE</sens><quantite>47</quantite><prix>46.78</prix></ordre>
+  <ordre><id>26</id><date>2026-11-02</date><client>C002</client><code_titre>FR0000000004</code_titre><sens>VENTE</sens><quantite>95</quantite><prix>95.37</prix></ordre>
+  <ordre><id>27</id><date>2026-11-12</date><client>C002</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>200</quantite><prix>143.26</prix></ordre>
+  <ordre><id>28</id><date>2026-11-23</date><client>C005</client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>103</quantite><prix>65.18</prix></ordre>
+  <ordre><id>29</id><date>2026-11-17</date><client>C006</client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>49</quantite><prix>19.43</prix></ordre>
+  <ordre><id>30</id><date>2026-11-08</date><client>C004</client><code_titre>FR0000000002</code_titre><sens>ACHAT</sens><quantite>88</quantite><prix>94.1</prix></ordre>
+  <ordre><id>31</id><date>2026-11-05</date><client>C001</client><code_titre>FR0000000002</code_titre><sens>XXX</sens><quantite>26</quantite><prix>142.85</prix></ordre>
+  <ordre><id>32</id><date>2026-11-21</date><client>C001</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>158</quantite><prix>62.67</prix></ordre>
+  <ordre><id>33</id><date>2026-11-22</date><client>C003</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>94</quantite><prix>76.38</prix></ordre>
+  <ordre><id>34</id><date>2026-11-05</date><client>C004</client><code_titre>FR0000000004</code_titre><sens>ACHAT</sens><quantite>124</quantite><prix>53.66</prix></ordre>
+  <ordre><id>35</id><date>2026-11-06</date><client>C001</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>68</quantite><prix>77.01</prix></ordre>
+  <ordre><id>36</id><date>2026-11-24</date><client>C002</client><code_titre>FR0000000001</code_titre><sens>ACHAT</sens><quantite>136</quantite><prix>60.65</prix></ordre>
+  <ordre><id>37</id><date>2026-11-24</date><client>C005</client><code_titre>FR0000000001</code_titre><sens>VENTE</sens><quantite>77</quantite><prix>146.99</prix></ordre>
+  <ordre><id>38</id><date>2026-11-04</date><client>C006</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>94</quantite><prix>137.16</prix></ordre>
+  <ordre><id>39</id><date>2026-11-13</date><client>C002</client><code_titre>FR0000000003</code_titre><sens>VENTE</sens><quantite>58</quantite><prix>95.85</prix></ordre>
+  <ordre><id>1</id><date>2026-11-27</date><client>C002</client><code_titre>FR0000000002</code_titre><sens>ACHAT</sens><quantite>190</quantite><prix>122.47</prix></ordre>
+</ordres>
