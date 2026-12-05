@@ -1,5 +1,6 @@
-*.log
-rejets.csv
-doublons.csvmetadata/rdbms/mysql_titres.json
+metadata/rdbms/mysql_titres.json
 rejets.txt
 doublons.txt
+rejets.csv
+doublons.csv
+*.log
